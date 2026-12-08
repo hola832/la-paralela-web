@@ -129,6 +129,9 @@
   font-size:14px;
 }
 @media(min-width:961px) {
+  .featured-curated .feature-highlight--seasonal {
+    grid-column:1/-1;
+  }
   .feature-selection {
     grid-template-columns:repeat(2,minmax(0,1fr));
     gap:clamp(18px,2vw,28px);
