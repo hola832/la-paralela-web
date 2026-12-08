@@ -21,7 +21,7 @@
   }
 
   .detail-navidad .lead-actions {
-    order:-5;
+    order:-4;
   }
 
   .detail-navidad .detail-media {
@@ -29,7 +29,7 @@
   }
 
   .detail-navidad .activity-poster {
-    order:-4;
+    order:-5;
     align-self:center;
     width:min(100%,320px);
     margin:24px 0 0;
