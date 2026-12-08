@@ -1,0 +1,46 @@
+/* Ajustes de la ficha de Navidad Paralela. */
+.detail-navidad .fact-location {
+  grid-column:1/-1;
+}
+
+.detail-navidad .detail-description > h2 {
+  margin-block-start:24px;
+}
+
+@media(max-width:640px) {
+  .detail-navidad .detail-copy > .eyebrow {
+    order:-8;
+  }
+
+  .detail-navidad .detail-copy > h1 {
+    order:-7;
+  }
+
+  .detail-navidad .detail-copy > .lead {
+    order:-6;
+  }
+
+  .detail-navidad .lead-actions {
+    order:-5;
+  }
+
+  .detail-navidad .detail-media {
+    display:contents;
+  }
+
+  .detail-navidad .activity-poster {
+    order:-4;
+    align-self:center;
+    width:min(100%,320px);
+    margin:24px 0 0;
+  }
+
+  .detail-navidad .navidad-facts {
+    order:-3;
+  }
+
+  .detail-navidad .detail-media > .video-block {
+    order:-2;
+    margin-block:28px;
+  }
+}
